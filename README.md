@@ -1,2 +1,2 @@
-# docker-wordpress
-Wordpress Docker env
+# wordpress
+WordPress for begining project
